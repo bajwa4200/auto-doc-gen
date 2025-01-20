@@ -1,0 +1,24 @@
+Metadata-Version: 2.4
+Name: auto-doc-gen
+Version: 0.1.0
+Summary: AST-based Python module documentation generator
+Author: Contributors
+License: MIT
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Provides-Extra: dev
+Requires-Dist: pytest>=7.4; extra == "dev"
+Requires-Dist: pytest-cov>=4.1; extra == "dev"
+Dynamic: license-file
+
+# Auto Doc Gen
+
+Walks a Python module AST and emits markdown from functions and class docstrings.
+
+## Quick start
+
+```bash
+pip install -e ".[dev]"
+pytest
+```
