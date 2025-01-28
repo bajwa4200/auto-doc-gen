@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+auto_doc_gen.egg-info/PKG-INFO
+auto_doc_gen.egg-info/SOURCES.txt
+auto_doc_gen.egg-info/dependency_links.txt
+auto_doc_gen.egg-info/requires.txt
+auto_doc_gen.egg-info/top_level.txt
+autodoc/__init__.py
+autodoc/core.py
+tests/test_autodoc.py
